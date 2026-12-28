@@ -36,7 +36,7 @@
     "@types/stylus": "^0.48.43",
     "@vitejs/plugin-basic-ssl": "^2.1.4",
     "@vitejs/plugin-vue": "^6.0.4",
-    "@vitest/coverage-v8": "^4.0.18",
+    "@vitest/coverage-v8": "^5.1.2",
     "@vitest/eslint-plugin": "^1.6.6",
     "@vitest/ui": "^4.0.18",
     "@vue/eslint-config-prettier": "^10.2.0",
